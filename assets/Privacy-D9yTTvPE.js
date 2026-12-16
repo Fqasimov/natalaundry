@@ -1,0 +1,1 @@
+import{L as r}from"./LegalPage-Jw4ph_-G.js";import{t as o}from"./index-BJbcgJUw.js";import{e as a,u as e,o as c}from"./vendor-iTYqbyb-.js";const u={__name:"Privacy",setup(t){return(p,s)=>(c(),a(r,{doc:e(o).privacy},null,8,["doc"]))}};export{u as default};

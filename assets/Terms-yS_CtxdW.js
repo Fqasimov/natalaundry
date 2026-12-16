@@ -1,0 +1,1 @@
+import{L as e}from"./LegalPage-Jw4ph_-G.js";import{t as r}from"./index-BJbcgJUw.js";import{e as o,u as t,o as a}from"./vendor-iTYqbyb-.js";const u={__name:"Terms",setup(s){return(c,m)=>(a(),o(e,{doc:t(r).terms},null,8,["doc"]))}};export{u as default};
